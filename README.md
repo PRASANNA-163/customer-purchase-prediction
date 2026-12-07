@@ -74,8 +74,6 @@ The dataset includes **13 input features** and **1 binary target variable** (`y`
 ## 👨‍💻 Author
 
 **Prasanna Patthi**  
-Data Science Intern – *SkillCraftTechnology*  
----
 
 ## 📬 Feel free to connect!
 
